@@ -11,7 +11,7 @@ import time
 # ==============================================================================
 WIFI_SSID = "Your_SSID"
 WIFI_PASS = "Your_PASS"
-API_URL = "http://192.168.1.100"  # IP вашего FastAPI сервера
+API_URL = ""  # IP вашего FastAPI сервера
 
 TG_TOKEN = "YOUR_BOT_TOKEN_HERE"  # Токен бота Telegram
 TG_CHAT_ID = "YOUR_CHAT_ID_HERE"  # Chat ID
